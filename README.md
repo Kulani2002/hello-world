@@ -1,2 +1,1 @@
-# hello-world
-This repository is for practicing the GitHub Flow.
+Motivated Electronic and Telecommunication Engineering trainee with strong academic performance (GPA 4.0) and a completed Software Engineering degree. Possessing hands-on experience in PCB design, SMT processes, RF systems, and industrial energy analysis. Seeking opportunities to apply technical knowledge in a challenging engineering environment.
